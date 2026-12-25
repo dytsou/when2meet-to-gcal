@@ -1,4 +1,10 @@
-# when2meet → Google Calendar
+<div align="center">
+  <a href="https://github.com/dytsou/when2meet-to-gcal" target="_blank" rel="noopener noreferrer">
+    <img
+      src=".github/social-preview.svg"
+    />
+  </a>
+</div>
 
 Chrome extension and Tampermonkey userscript: on a [when2meet](https://www.when2meet.com) Group results page, pick a meeting duration (30 / 60 / 90 / 120 or custom), see the best **continuous full-attendance** windows highlighted on the native grid, resolve ties from a list, and open a prefilled Google Calendar event (TEMPLATE URL — no OAuth).
 
@@ -14,13 +20,12 @@ Chrome extension and Tampermonkey userscript: on a [when2meet](https://www.when2
 
 The extension follows the browser language and currently supports English and Traditional Chinese (`zh-TW`). The Tampermonkey userscript remains English.
 
-
 ## Install with Tampermonkey (alternate)
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (or a compatible userscript manager).
 2. Open the raw script URL (Tampermonkey should prompt to install):
 
-   https://raw.githubusercontent.com/dytsou/when2meet-to-gcal/main/when2meet-to-gcal.user.js
+   [https://raw.githubusercontent.com/dytsou/when2meet-to-gcal/main/when2meet-to-gcal.user.js](https://raw.githubusercontent.com/dytsou/when2meet-to-gcal/main/when2meet-to-gcal.user.js)
 
    Or: Tampermonkey Dashboard → Utilities → **Install from URL** → paste the same link.
 3. Open a when2meet **Group** results page (specific dates). A floating panel appears (bottom-left by default).
