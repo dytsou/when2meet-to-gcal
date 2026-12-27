@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           fetch-tags: true
 
-      - uses: dytsou/release/bump-patch-version@eac0ccfbc05667ecece123c8da0ba030b598903b # v1.7.0
+      - uses: dytsou/release/bump-patch-version@4f1ec0341aeec7f438eadc1f3ba1a9d15e111ee3 # v1.8.0
         id: bump
 
       - name: Sync userscript and extension versions
